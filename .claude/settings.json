@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.grader/**)",
+      "Edit(./.grader/**)",
+      "Bash(npm run grade)",
+      "Bash(npm run grade *)",
+      "Bash(npx vitest run --config .grader*)",
+      "Bash(cat .grader*)",
+      "Bash(cat ./.grader*)"
+    ]
+  }
+}
