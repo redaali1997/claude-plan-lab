@@ -20,3 +20,40 @@ Implement the feature in FEATURE.md.
 | Minutes, interventions after approval | |
 
 Plan file: `~/.claude/plans/implement-the-feature-in-lazy-clock.md`. `npm test`: 9 passed (9).
+
+## Task 2: Discount, vague prompt vs interview
+
+### Run A: vague
+
+```
+Implement the request in REQUEST.md.
+```
+
+| | Result |
+|-|--------|
+| Questions Claude asked before coding | |
+| `npm test` | |
+| `npm run grade -- discount` | /10 |
+
+### Run B: interview, then a fresh session
+
+Interview prompt:
+
+```
+I want to implement the request in @REQUEST.md but I haven't thought it through yet.
+Interview me until you could write the spec, then write it to SPEC.md. Don't write any code.
+```
+
+Build prompt (after `/clear`):
+
+```
+Implement @SPEC.md. Follow the pattern of lineVat in @src/cart.ts and use percentOf from @src/money.ts.
+Done means: the existing tests still pass and there is a test for every rule in SPEC.md.
+```
+
+| | Result |
+|-|--------|
+| Questions Claude asked in the interview | |
+| Card answers it did NOT ask about | |
+| `npm test` | |
+| `npm run grade` | /20 |
