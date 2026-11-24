@@ -37,7 +37,7 @@ npm run reset    # restores src/ and test/ to the committed scaffold
 
 | Task | Status | What to do |
 |------|--------|------------|
-| 1. VAT feature in plan mode | **current** | See below. |
+| 1. VAT feature in plan mode | done (10/10) | See below. |
 
 ### Task 1
 
