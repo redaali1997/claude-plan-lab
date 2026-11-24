@@ -14,7 +14,7 @@ Implement the feature in FEATURE.md.
 | Did the plan say "per line" rounding? | Yes, with the PEN + CASE proof (351 vs 350) |
 | Did the plan list every file it will touch? | Yes: cart.ts, receipt.ts, test/receipt.test.ts |
 | Did the plan include tests? | Yes, 7 VAT tests + `npm test` as the check |
-| What did you change with Ctrl+G? | |
+| What did you change with Ctrl+G? | Edited the plan (yes; details not recorded) |
 | Approval option you picked | |
 | `npm run grade` | 10/10 |
 | Minutes, interventions after approval | |
