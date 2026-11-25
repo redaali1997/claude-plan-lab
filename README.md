@@ -41,7 +41,7 @@ npm run reset    # restores src/ and test/ to the committed scaffold
 | Task | Status | What to do |
 |------|--------|------------|
 | 1. VAT feature in plan mode | done (10/10) | See below. |
-| 2. Discount: vague prompt vs interview | **current** | See below. |
+| 2. Discount: vague prompt vs interview | done (Claude asked before coding, even on the vague prompt) | See below. |
 
 ### Task 1
 

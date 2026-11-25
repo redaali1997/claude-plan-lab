@@ -31,7 +31,7 @@ Implement the request in REQUEST.md.
 
 | | Result |
 |-|--------|
-| Questions Claude asked before coding | |
+| Questions Claude asked before coding | It interviewed on its own, even with the vague prompt (2026-11-25) |
 | `npm test` | |
 | `npm run grade -- discount` | /10 |
 
