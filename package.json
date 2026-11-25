@@ -5,7 +5,8 @@
   "scripts": {
     "test": "vitest run",
     "grade": "vitest run --config .grader/vitest.config.ts",
-    "reset": "git checkout -- src test && git clean -fdq src test"
+    "reset": "git checkout -- src test && git clean -fdq src test",
+    "state": "node scripts/state.mjs"
   },
   "devDependencies": {
     "vitest": "5.1.1"

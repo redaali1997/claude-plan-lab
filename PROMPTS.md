@@ -57,3 +57,14 @@ Done means: the existing tests still pass and there is a test for every rule in 
 | Card answers it did NOT ask about | |
 | `npm test` | |
 | `npm run grade` | /20 |
+
+## Task 3: Rewind drill
+
+| Step | What you saw |
+|------|--------------|
+| 1. After Esc: changed files | |
+| 2. After Restore code and conversation | |
+| 3. Bash trap: REQUEST.md / FEATURE.md back after /rewind? | |
+| 4. /btw question in the transcript (Ctrl+O)? | |
+| 5. After --resume: earlier prompts in /rewind? | |
+
